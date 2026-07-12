@@ -10,17 +10,17 @@
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;1,6..96,400;1,6..96,500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
 <style>
   :root {
-    /* Nocturnal iris-and-vapour house — a deliberate single-world palette */
-    --ink:        #17121d;  /* aubergine-ink ground */
-    --ink-2:      #1f1826;  /* raised panel */
-    --ink-3:      #2a2233;  /* hairline / border */
-    --bone:       #e9e1d2;  /* warm bone — primary text */
-    --bone-dim:   #b8ad9c;  /* muted bone */
-    --bone-faint: #776f66;  /* captions on ink */
-    --brass:      #b08d57;  /* antique brass */
-    --brass-lo:   #8a6f45;
-    --iris:       #7b6598;  /* smoky iris — the one signature accent */
-    --iris-glow:  #9b83ba;
+    /* Gold-and-black house — deep black ground, gold as the single luxe accent */
+    --ink:        #0b0a08;  /* near-black ground, faintly warm */
+    --ink-2:      #14120e;  /* raised panel */
+    --ink-3:      #2a251b;  /* hairline / border */
+    --bone:       #f2ecda;  /* warm ivory — primary text */
+    --bone-dim:   #b9ae97;  /* muted ivory */
+    --bone-faint: #7c7360;  /* captions on ink */
+    --brass:      #c8a04a;  /* gold */
+    --brass-lo:   #97741f;  /* deep antique gold */
+    --iris:       #cba64f;  /* gold accent */
+    --iris-glow:  #ecce85;  /* pale champagne-gold highlight */
 
     --measure: 62ch;
     --ease: cubic-bezier(0.22, 1, 0.36, 1);
@@ -57,8 +57,8 @@
     pointer-events: none;
     z-index: 0;
     background:
-      radial-gradient(120% 80% at 50% -10%, rgba(123, 101, 152, 0.14), transparent 55%),
-      radial-gradient(100% 60% at 50% 120%, rgba(176, 141, 87, 0.08), transparent 60%);
+      radial-gradient(120% 80% at 50% -10%, rgba(203, 166, 79, 0.16), transparent 55%),
+      radial-gradient(100% 60% at 50% 120%, rgba(151, 116, 31, 0.10), transparent 60%);
   }
 
   ::selection { background: var(--iris); color: #fff; }
@@ -164,7 +164,7 @@
     line-height: 0.92;
     font-weight: 400;
     letter-spacing: -0.01em;
-    background: linear-gradient(180deg, var(--bone) 30%, #cbbfae 100%);
+    background: linear-gradient(178deg, #f6efdc 22%, var(--iris-glow) 72%, var(--brass-lo) 108%);
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
@@ -264,7 +264,7 @@
     position: absolute;
     width: 340px; height: 340px;
     border-radius: 50%;
-    background: radial-gradient(circle, rgba(123,101,152,0.35), transparent 68%);
+    background: radial-gradient(circle, rgba(203,166,79,0.32), transparent 68%);
     filter: blur(10px);
     animation: breathe 7s ease-in-out infinite;
   }
@@ -292,8 +292,8 @@
     height: 240px;
     border-radius: 14px 14px 20px 20px;
     background:
-      linear-gradient(135deg, rgba(255,255,255,0.16), transparent 40%),
-      linear-gradient(200deg, rgba(123,101,152,0.55), rgba(23,18,29,0.85) 70%);
+      linear-gradient(135deg, rgba(255,246,220,0.18), transparent 40%),
+      linear-gradient(200deg, rgba(200,160,74,0.5), rgba(11,10,8,0.9) 70%);
     border: 1px solid rgba(233,225,210,0.14);
     box-shadow:
       inset 6px 0 18px rgba(255,255,255,0.06),
@@ -346,7 +346,7 @@
     border-radius: 50%;
     background: var(--ink);
     border: 1px solid var(--brass);
-    box-shadow: 0 0 0 4px var(--ink), 0 0 14px rgba(155,131,186,0.6);
+    box-shadow: 0 0 0 4px var(--ink), 0 0 14px rgba(236,206,133,0.65);
   }
   .note .tier {
     font-family: "Jost", sans-serif;
@@ -413,9 +413,9 @@
     background: linear-gradient(var(--brass), var(--brass-lo));
     border-radius: 3px;
   }
-  .c1 .swatch { background: radial-gradient(circle at 50% 40%, #3a2d4a, #1b1524); }
-  .c2 .swatch { background: radial-gradient(circle at 50% 40%, #4a3320, #1f1712); }
-  .c3 .swatch { background: radial-gradient(circle at 50% 40%, #2b3540, #131a1f); }
+  .c1 .swatch { background: radial-gradient(circle at 50% 38%, #4a3c18, #100d07); }
+  .c2 .swatch { background: radial-gradient(circle at 50% 38%, #6a5216, #120e07); }
+  .c3 .swatch { background: radial-gradient(circle at 50% 38%, #382f1a, #0d0b07); }
   .card .idx {
     font-family: "Jost", sans-serif;
     font-size: 0.64rem;
@@ -449,7 +449,7 @@
   /* ---------- Ritual / atelier band ---------- */
   .atelier {
     background:
-      linear-gradient(180deg, transparent, rgba(123,101,152,0.06), transparent);
+      linear-gradient(180deg, transparent, rgba(200,160,74,0.06), transparent);
   }
   .atelier-grid {
     display: grid;
@@ -671,7 +671,7 @@
 
     <div class="grid">
       <article class="card c1">
-        <div class="swatch"><div class="mini" style="background:linear-gradient(200deg,#4a3960,#1b1524);"></div></div>
+        <div class="swatch"><div class="mini" style="background:linear-gradient(200deg,#c8a04a,#3a2c0d);"></div></div>
         <p class="idx">01 &mdash; Extrait</p>
         <h3>Aurore Tendre</h3>
         <p class="family">Iris &middot; Floral Powder</p>
@@ -680,7 +680,7 @@
       </article>
 
       <article class="card c2">
-        <div class="swatch"><div class="mini" style="background:linear-gradient(200deg,#6a4526,#1f1712);"></div></div>
+        <div class="swatch"><div class="mini" style="background:linear-gradient(200deg,#e0c06a,#4a3610);"></div></div>
         <p class="idx">02 &mdash; Extrait</p>
         <h3>Voile de Nuit</h3>
         <p class="family">Amber &middot; Resinous</p>
@@ -689,7 +689,7 @@
       </article>
 
       <article class="card c3">
-        <div class="swatch"><div class="mini" style="background:linear-gradient(200deg,#33454f,#131a1f);"></div></div>
+        <div class="swatch"><div class="mini" style="background:linear-gradient(200deg,#b89334,#2e2409);"></div></div>
         <p class="idx">03 &mdash; Extrait</p>
         <h3>Iris Fum&eacute;</h3>
         <p class="family">Smoke &middot; Mineral Iris</p>
@@ -795,7 +795,7 @@
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     }
 
-    const COLORS = ["123,101,152", "176,141,87", "155,131,186"];
+    const COLORS = ["200,160,74", "236,206,133", "151,116,31"];
     function spawn() {
       return {
         x: w * (0.32 + Math.random() * 0.36),

@@ -5,8 +5,8 @@ Everything lives in [`index.html`](./index.html) — no build step, no dependenc
 
 ## Design
 
-- **Palette** — a nocturnal *iris-and-vapour* identity: aubergine-ink ground, warm
-  bone text, antique brass, and a single smoky-iris accent.
+- **Palette** — **gold and black**: a near-black ground, warm ivory text, and gold
+  as the single luxe accent (deep antique gold through pale champagne highlight).
 - **Type** — Bodoni Moda (Didone display, the vernacular of fragrance advertising),
   Jost (geometric caps for labels), EB Garamond (body). Loaded from Google Fonts.
 - **Signature moment** — an animated *sillage* (scent trail) rising off the flacon,
