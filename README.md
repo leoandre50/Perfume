@@ -24,8 +24,16 @@ python3 -m http.server 8000
 
 ## Publishing with GitHub Pages
 
-1. Push this branch (or merge it to your default branch).
-2. In the repository: **Settings → Pages**.
-3. Under **Build and deployment**, set **Source** to *Deploy from a branch*.
-4. Choose the branch and the `/ (root)` folder, then **Save**.
-5. Your site goes live at `https://leoandre50.github.io/Perfume/` within a minute.
+Deployment is automated by [`.github/workflows/deploy-pages.yml`](./.github/workflows/deploy-pages.yml).
+On every push to `main`, the workflow enables Pages (first run only) and deploys
+the site — no manual Settings toggle required.
+
+Once this branch is merged to `main`, the site goes live at:
+
+**https://leoandre50.github.io/Perfume/**
+
+To deploy without waiting for a push, run the **Deploy landing page to GitHub Pages**
+workflow manually from the repository's **Actions** tab (`workflow_dispatch`).
+
+> If the first run fails to enable Pages (org policy can block API enablement),
+> enable it once under **Settings → Pages → Source → GitHub Actions**, then re-run.
